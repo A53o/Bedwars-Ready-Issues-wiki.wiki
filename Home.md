@@ -4,7 +4,7 @@
 A Simple Modpack For Bedwars
 
 ## How To Install
-For MultiMC/Prism Launcher, open the launcher click on add instance, click on modrinth then search "Bedwars Ready" click on the first one then click create instance then you're done! For modrinth launcher read this [guide](https://support.modrinth.com/en/articles/8802250-modpacks-on-modrinth)
+For MultiMC/Prism Launcher, open the launcher click on add instance, click on modrinth then search "Bedwars Ready" click on the first one then click create instance, then make sure to change the java version to java 8 then you're done! For modrinth launcher read this [guide](https://support.modrinth.com/en/articles/8802250-modpacks-on-modrinth)
 
 ## After Install
 It is recommended that you install optifine for better performance, its not inclued in this modpack because of legal reasons.
