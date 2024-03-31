@@ -1,5 +1,4 @@
-# Welcome to the Bedwars-
-Ready wiki!
+# Welcome to the Bedwars Ready wiki!
 
 ## Bedwars Ready
 A Simple Modpack For Bedwars
