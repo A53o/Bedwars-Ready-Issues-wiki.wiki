@@ -10,4 +10,4 @@ For MultiMC/Prism Launcher, open the launcher click on add instance, click on mo
 It is recommended that you install optifine for better performance, its not inclued in this modpack because of legal reasons.
 
 ## Usage
-Ingame you have a gui that can be opened with "right shift", in this gui you have many options for all the mods, and theres a gui for HitParticles if you press "k" the index slider is the particle type and the slider below that is the amount of particles.
+Ingame you have a gui that can be opened with "right shift", in this gui you have many options for all the mods, and theres a gui for HitParticles if you press "k" the index slider is the particle type and the slider below that is the amount of particles, And now in v1.2.0 and up theres a quick play menu when "x" is pressed.
